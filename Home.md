@@ -1,10 +1,13 @@
-****TEAM****
+# Pictures
 
-* Vivek Patel
-* Aashutosh Singh
-* Anup Hariyapla Lingaraj
-* Raghav Mahajan
-* Akhil Pattipati
+
+# ****TEAM****
+
+* Vivek Patel : 
+* Aashutosh Singh : 
+* Anup Hariyapla Lingaraj : 
+* Raghav Mahajan : rm38935n@pace.edu
+* Akhil Pattipati: ap73691n@pace.edu
 
 # Project Description
 ***
@@ -32,4 +35,3 @@ The important role of our web application platform is to provide a better and re
 * React.js 
 * JavaScript 
 * JQuery
-
