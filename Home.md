@@ -3,9 +3,9 @@
 
 # ****TEAM****
 
-* Vivek Patel : 
-* Aashutosh Singh : 
-* Anup Hariyapla Lingaraj : 
+* Vivek Patel : pp60132n@pace.edu
+* Aashutosh Singh : as03681n@pace.edu
+* Anup Hariyapla Lingaraj :ah31671n@pace.edu 
 * Raghav Mahajan : rm38935n@pace.edu
 * Akhil Pattipati: ap73691n@pace.edu
 
@@ -15,7 +15,7 @@ The important role of our web application platform is to provide a better and re
 
 # Communication mode
 * Trello
-* Meetings on every Tuesday and Friday
+* Meetings on every Tuesday and Saturday
 * WhatsApp Group Chat
 ***
 
